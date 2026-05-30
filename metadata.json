@@ -1,0 +1,6 @@
+{
+  "name": "ClipDrop AI Studio",
+  "description": "An interactive studio console for creating scripts, subtitles, SEO tags, and managing video timelines powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
